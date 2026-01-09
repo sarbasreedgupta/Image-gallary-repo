@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery | CodeAlpha</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <h1> Image Gallery</h1>
+    <p> Internship Task – CodeAlpha</p>
+</header>
+
+<!-- ===== DESCRIPTION ===== -->
+<div class="description">
+    <p>
+        This Image Gallery project is developed using HTML, CSS, and JavaScript.
+        It features a responsive layout, premium black & gold UI, image navigation,
+        lightbox view, hover effects, and category-based filtering.
+    </p>
+</div>
+
+<!-- ===== FILTER + UPLOAD ===== -->
+<div class="controls">
+    <div class="filters">
+        <button onclick="filterImages('all')">All</button>
+        
+    </div>
+
+    <!-- Upload Image -->
+    <div class="upload">
+        <label for="uploadInput">➕ Add Image</label>
+        <input type="file" id="uploadInput" accept="image/*" hidden>
+    </div>
+</div>
+
+<!-- ===== GALLERY ===== -->
+<div class="gallery" id="gallery">
+    <img src="images/4.jpg" class="image nature" onclick="openLightbox(0)">
+    <img src="images/download.jpg" class="image nature" onclick="openLightbox(1)">
+    <img src="images/images.jpg" class="image city" onclick="openLightbox(2)">
+    <img src="images/beautiful-shot-sunset-seaside-with-boat-middle_181624-443.avif" class="image city" onclick="openLightbox(3)">
+</div>
+
+<!-- ===== LIGHTBOX ===== -->
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+    <img id="lightbox-img">
+    <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+<footer>
+  CodeAlpha Image Gallery ©2025 by Sarbasree. All rights reserved.
+</footer>
+
+
+<script src="script3.js"></script>
+</body>
+</html>
